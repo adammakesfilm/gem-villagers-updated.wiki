@@ -27,16 +27,16 @@ substituting the villager you want in place of `<villager>`. You can pull from t
 See the list of villagers below and see the relevant wiki page for the list of sold mini-blocks. 
 | Gem Villager | Wiki Page Link |
 |---|---|
-| Aquatic |  |
-| Concrete |  |
-| Functional |  |
-| More Blocks |  |
-| Natural |  |
-| Nether |  |
-| Ores |  |
-| Precious |  |
-| Redstone |  |
-| Stones |  |
-| Wood |  |
-| Gem Collector |  |
-| Diamonds for Gems |  |
+| Aquatic |[Wiki Page🔗](https://github.com/adammakesfilm/gem-villagers-updated/wiki/Aquatic-Villager)|
+| Concrete |[Wiki Page🔗](https://github.com/adammakesfilm/gem-villagers-updated/wiki/Concrete-Villager)|
+| Functional |[Wiki Page🔗](https://github.com/adammakesfilm/gem-villagers-updated/wiki/Functional-Villager)|
+| More Blocks |[Wiki Page🔗](https://github.com/adammakesfilm/gem-villagers-updated/wiki/More-Blocks-Villager)|
+| Natural |[Wiki Page🔗](https://github.com/adammakesfilm/gem-villagers-updated/wiki/Natural-Villager)|
+| Nether |[Wiki Page🔗](https://github.com/adammakesfilm/gem-villagers-updated/wiki/Nether-Villager)|
+| Ores |[Wiki Page🔗](https://github.com/adammakesfilm/gem-villagers-updated/wiki/Ores-Villager)|
+| Precious |[Wiki Page🔗](https://github.com/adammakesfilm/gem-villagers-updated/wiki/Precious-Villager)|
+| Redstone |[Wiki Page🔗](https://github.com/adammakesfilm/gem-villagers-updated/wiki/Redstone-Villager)|
+| Stones |[Wiki Page🔗](https://github.com/adammakesfilm/gem-villagers-updated/wiki/Stones-Villager)|
+| Wood |[Wiki Page🔗](https://github.com/adammakesfilm/gem-villagers-updated/wiki/Wood-Villager)|
+| Gem Collector |WIP|
+| Diamonds for Gems |WIP|
