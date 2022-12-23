@@ -1,4 +1,4 @@
-The More Blocks Villager buys the Aquamarine Gem and sells the following mini-blocks:
+The More Blocks Villager buys the Sapphire Gem and sells the following mini-blocks:
 * Bricks
 * Sandstone
 * Red Sandstone
